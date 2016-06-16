@@ -1,13 +1,6 @@
 # **SWAYAT - Postures** #
->
 
-
-
-
-
->
 # **Approach** #
-
 
 # **LIPM for stance leg** #
 
