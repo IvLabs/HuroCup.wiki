@@ -2,7 +2,7 @@
 * [Human Locomotion]()
 * [Linear Inverted Pendulum Model]()
 * [Kinematics]()
-* [Dynamics - Lagrangian Appraoch]()
+* [Dynamics - Lagrangian Approach]()
 * [Gait Pattern Generation]()
 * [COM Trajectory Generation]()
 
