@@ -1,12 +1,6 @@
 ##SWAYAT
-* Human Locomotion  
+* Human Locomotion 
 * LIPM 
-* Joint Angles 
-* MATLAB plot of stance and swing leg trajectories
-* Hip Trajectory analysis 
-* Gaussian Trajectory 
-* COM
+* Kinematics
 * Gait Pattern Generation 
-* Lagrange
-* Image Processing
-
+* COM trajectory Generation
