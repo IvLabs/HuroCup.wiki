@@ -1,6 +1,6 @@
 ##SWAYAT
 * Human Locomotion 
-* LIPM 
+* Linear Inverted Pendulum Model 
 * Kinematics
 * Gait Pattern Generation 
 * COM trajectory Generation
