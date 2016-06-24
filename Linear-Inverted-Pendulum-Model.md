@@ -18,7 +18,7 @@ Accordingly,
 
 
     
-![Linear Inverted Pendulum Model](https://drive.google.com/drive/folders/0Bz2KzMk46eX5RUh4enpmZTRvblE)
+![Linear Inverted Pendulum Model](https://drive.google.com/drive/folders/0Bz2KzMk46eX5RUh4enpmZTRvblE)   
 This is the Lagrange’s equation for LIPM.For solving two second order differential equation,we need few initial conditions,θ(0) and θ(dot)(0).   
 Lets assume,at t=0,the position of pendulum is vertical,i.e. θ(0)=0.
 At this point,the CoM will have some velocity v.
