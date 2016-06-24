@@ -21,15 +21,15 @@ This is the Lagrange’s equation for LIPM.For solving two second order differen
 Lets assume,at t=0,the position of pendulum is vertical,i.e. θ(0)=0.
 At this point,the CoM will have some velocity v.
 Balancing the forces at this point,  
-mg=(mv^2)/l
-v=√gl
-w=√g/l
+mg=(mv^2)/l  
+v=√gl   
+w=√g/l   
 
 This is the maximum angular velocity the CoM can have,else the bot will be unstable.    
-Thus,for solving the differential equation,we can take any value of w less than than the worst case angular velaocity.
+Thus,for solving the differential equation,we can take any value of w less than than the worst case angular velocity.
  
  Solving this equation, we get values of θ for time t.Using this data the maximum angle θmax can be calculated. The equivalent length of limbs is assumed to be constant for application of LIPM.
-The above data is applicable in sagittal plane. Using the LIPM, the stride period and hence the step period is calculated.
+The above data is applicable in sagittal plane. Using the LIPM, the stride period and hence the step period is calculated.    
 Stride period=T=2π√(l/g)
 ###Calculating step length
 
