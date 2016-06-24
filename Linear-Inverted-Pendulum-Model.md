@@ -14,7 +14,7 @@ It will follow the dynamics of the inverted pendulum.
 ###*Euler lagrange method*  
 Let K and P be the kinetic and potential engergy of a body respectively.
 Then, the lagrangian is given by   
-L=K-P 
+L=K-P     
 Then, the Euler Lagrange equation is given by,   
 d (dL/dx(dot))/dt =dL/dx   
 The kinectic and potential energy are function of x.   
@@ -46,7 +46,7 @@ The above data is applicable in sagittal plane. Using the LIPM, the stride perio
 Stride period=T=2π√(l/g)   
 Stride period will be same as that of normal pendulum.
 ###*Calculating step length*
-![](https://docs.google.com/drawings/d/1tfT_2EoX92cxiuOfs6yjLb4nD87wnDN4OxyVvi-P_Cc/edit)
+![](https://drive.google.com/drive/folders/0Bz2KzMk46eX5RUh4enpmZTRvblE)
 
 
 
