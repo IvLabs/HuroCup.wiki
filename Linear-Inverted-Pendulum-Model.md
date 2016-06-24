@@ -9,7 +9,7 @@ This can be done by
 2)by moving the pivot point horizontally changing the rate of rotation of a mass mounted on the pendulum on an axis parallel to the pivot axis and thereby generating a net torque on the pendulum. 
 ##Equation of motion
 ###*Euler lagrange method*
-###*Euler lagrane method for Inverted Pendulum*
+###*Euler lagrange method for Inverted Pendulum*
 Consider a pendulum of mass m and length l with angular displacement θ from the vertical. From the geometry, the expressions for the kinetic and potential energies are  
 K=(1/2)mv^2=(1/2)m(lθ)^2   
 U=mgl(1-cosθ)    
