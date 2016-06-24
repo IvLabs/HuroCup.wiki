@@ -48,6 +48,10 @@ Stride period will be same as that of normal pendulum.
 ###*Calculating step length*
 ![](https://drive.google.com/drive/folders/0Bz2KzMk46eX5RUh4enpmZTRvblE)
 
+From the figure,let the rare foot be blue in colour and front foot be the black one initially.
+For balancing the CoM,point A must be located at centre of segment PQ.
+Therefore,from simple geometry,   
+step length=4*l*sin(0)
 
 
 
