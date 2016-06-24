@@ -17,6 +17,8 @@ Accordingly,
 
 
 
+    
+![Linear Inverted Pendulum Model](https://drive.google.com/drive/folders/0Bz2KzMk46eX5RUh4enpmZTRvblE)
 This is the Lagrange’s equation for LIPM.For solving two second order differential equation,we need few initial conditions,θ(0) and θ(dot)(0).   
 Lets assume,at t=0,the position of pendulum is vertical,i.e. θ(0)=0.
 At this point,the CoM will have some velocity v.
@@ -30,7 +32,8 @@ Thus,for solving the differential equation,we can take any value of w less than 
  
  Solving this equation, we get values of θ for time t.Using this data the maximum angle θmax can be calculated. The equivalent length of limbs is assumed to be constant for application of LIPM.
 The above data is applicable in sagittal plane. Using the LIPM, the stride period and hence the step period is calculated.    
-Stride period=T=2π√(l/g)
+Stride period=T=2π√(l/g)   
+Stride period will be same as that of normal pendulum.
 ###Calculating step length
 
 
