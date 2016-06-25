@@ -23,7 +23,7 @@ During walking , the COM shifts its position from center to stance leg and then 
 
 ![alt text](Pictures/topview.png "Title")   
 
-# Calculating roll angles for stance foot motor  
+## Calculating roll angles for stance foot motor  
 In order to calculate roll angle for the foot, let us consider front view of the biped.
 For proper balancing, the CoM must be above the stance leg foot with slight error in either direction.
 For simplicity ,let us consider it to be exactly above the stance leg foot.    
