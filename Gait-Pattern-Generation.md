@@ -22,3 +22,15 @@ Thus swing hip and stance hip trajectories were generated.
 During walking , the COM shifts its position from center to stance leg and then back to center and this pattern repeats itself when swing leg becomes stance leg. Accordingly there is corresponding lateral shift in the positions of swing hip and stance hip which can be observed in the top view. When seen in front view the maximum angle made by the COM with the vertical (when it is shifted maximum to the stance leg side) is 8.865 degree .Thus the plot of shift of COM in top view is generated geometrically using this value of angle.
 
 ![alt text](Pictures/topview.png "Title")   
+
+# Calculating roll angles for stance foot motor  
+In order to calculate roll angle for the foot, let us consider front view of the biped.
+For proper balancing, the CoM must be above the stance leg foot with slight error in either direction.
+For simplicity ,let us consider it to be exactly above the stance leg foot.    
+Therefore from geometry,   
+tan(θmax⁡)=w/L,   
+Thus we got the maximum roll angle for stance foot.   
+The values would be varying from - θmax to + θmax in specific time period T which is total stride time.
+Assuming the distribution to be sinusoidal, we get    
+θ(t)=θmax⁡ sin⁡(2*t*π)
+
