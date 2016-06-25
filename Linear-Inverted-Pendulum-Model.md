@@ -56,7 +56,7 @@ From the figure,let the rare foot be blue in colour and front foot be the black 
 For balancing the CoM,point A must be located at centre of segment PQ.
 Therefore,from simple geometry,   
 step length=4Lsin(0)   
-![](https://i.ytimg.com/vi/-QVENB3aEvY/maxresdefault.jpg)
+
 
 
 
