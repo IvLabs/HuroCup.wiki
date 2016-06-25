@@ -35,11 +35,11 @@ pathological gait. Nearly a century ago, A.A. Marks, an American prosthetist, of
 10. Stride Period
        
 
-1. Stance phase
-    Stance is the time when the foot is in contact with the ground, constituting 62 percent of the gait cycle.
+1.Stance phase
+  Stance is the time when the foot is in contact with the ground, constituting 62 percent of the gait cycle.
 
-2. Swing Phase 
-    Swing denotes the time when the foot is in the air, constituting the remaining 38 percent of               
+2.Swing Phase 
+  Swing denotes the time when the foot is in the air, constituting the remaining 38 percent of               
 the gait cycle.the swing phase could be defined as the phase when all portions of the foot    
 are in forward motion.                           
 
@@ -67,7 +67,7 @@ periods of double-limb support represent 25 percent of the gait cycle
    The step period is the segment of time in seconds taken for one     step to occur and is measured from an event of one foot to the following occurrence of the same event with the other foot.
 
 10.Stride period
-     Stride period or cycle time is the period of time in seconds from initial contact of one foot to the following initial contact of the same foot.
+   Stride period or cycle time is the period of time in seconds from initial contact of one foot to the following initial contact of the same foot.
   
 
 <a name="abcd3"></a> 
