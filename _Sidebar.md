@@ -1,4 +1,4 @@
-* [Wiki Home]()
+* [Wiki Home](https://github.com/IVLABS/HuroCup/wiki)
 * [Human Locomotion](https://github.com/IVLABS/HuroCup/wiki/Human-Locomotion)
 * [Linear Inverted Pendulum Model](https://github.com/IVLABS/HuroCup/wiki/Linear-Inverted-Pendulum-Model)
 * [Kinematics](https://github.com/IVLABS/HuroCup/wiki/Kinematics)
