@@ -13,4 +13,4 @@ X coordinate of swing hip trajectory : x_hip = x_hip_stance + 74*sin(delta)
 Z coordinate of swing hip trajectory : Same as z coordinate of stance hip.     
 Where delta denotes the range of angles obtained by taking the maximum hip inclination on both the sides .      
 
-Thus swing hip and stance hip trajectories were generated.
+Thus swing hip and stance hip trajectories were generated and plotted in top view.
