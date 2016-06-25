@@ -20,8 +20,8 @@ pathological gait. Nearly a century ago, A.A. Marks, an American prosthetist, of
                  
 ![](https://github.com/IVLABS/HuroCup/blob/master/Wiki/9110f1.gif?raw=true)
 
-
-Gate Terminology
+<a name="abcd2"></a> 
+####Gate Terminology
       1. Stance phase
       2. Swing phase
       3. Dual Support Phase (DSP)             
@@ -93,24 +93,25 @@ The total gait cycle can be divided into eight phases: initial contact (IC), loa
 ####Determinants of Gaits
 These determinants of gait are based on two principles: 1) Any displacement that elevates, depresses or moves the center of mass beyond normal maximum excursion limits wastes energy, and 2) Any abrupt or irregular movement will waste energy even when that movement does not exceed the normal maximum displacement limits of the center of mass.Saunders et al. defined walking as the translation of the center of mass through space in a manner requiring the least energy expenditure. They identified six determinants or variables that affect that energy expenditure: 
 
-1. Pelvic Rotation
-2. Pelvic Tilt
-3. Lateral Pelvic Displacement
+1. Pelvic Rotation(#abcd51)
+2. Pelvic Tilt(#abcd52)
+3. Lateral Pelvic Displacement(#abcd53)
 4. [Knee Flexion at midstance](#abcd54)
 5. [Foot and Ankle motion](#abcd55)
 6. [Knee Motion](#abcd56)
 
-1.Pelvic Rotation
+<a name="abcd51"></a> 
+#####Pelvic Rotation
            The Stance leg is elastically linked through the joints of the  pelvis with the advancing swing leg. During the  swing phase, the pelvis rotates in the opposite direction, first returning to its neutral position and then continuing to rotate an additional 4 degrees. Thus the total range of pelvic rotation is 8 degrees as shown in the figure.
 
-In the act of pelvic rotation, both the stance and swing limbs are effectively lengthened through the rotation that uses the pelvic width to extend both support points. At the very time when the center of mass would otherwise     drop excessively, this rotation prevents .95cm (3/8-inch) of downward displacement of the center of mass.
+In the act of pelvic rotation, both the stance and swing limbs are effectively lengthened through the rotation that uses the pelvic width to extend both support points. At the very time when the center of mass would otherwise drop excessively, this rotation prevents .95cm (3/8-inch) of downward displacement of the center of mass.
 
-
-
-2.  Pelvic Tilt 
+<a name="abcd52"></a> 
+#####Pelvic Tilt 
  At mid stance, the center of mass reaches its highest point as the body vaults over a planted(stance)leg. It would be even higher were it not for the pelvis, which tilts down toward the swing side 5 degrees from vertical (positive Trendelenburg sign) and thus depresses the center of mass 0.5 cm (3/16-inch) in an efficient method of energy conservation. This is referred to as pelvic tilt and is possible only in conjunction with adequate limb clearance in swing phase as shown in the  Figure .The figure shows that Pelvic tilt reduces vertical displacement of the center of mass. 
 
-3.  Lateral Pelvic Displacement 
+<a name="abcd53"></a> 
+#####Lateral Pelvic Displacement 
        To avoid extraordinary muscular and balancing demands, the pelvis shifts over the support point of the stance limb. If the lower extremities dropped directly vertical from the hip joint, the center of mass would be required to shift three to four inches to each side to be positioned effectively over the supporting foot. The knees permit a vertical shinbone posture with both shinbones are in close proximity to each other. This narrows the walking base to 5-10 cm (2-4 inches) from heel center to heel center. This reduces the lateral shift required of the center of mass to 2.5 cm (1 inch) toward either side see the  Figure . the figure shows that Lateral pelvic displacement improves the position of the center of mass over the support limb .The walking base or stride/step width typically is measured from one ankle joint center to the other although it often is described as the measurement from heel center to heal center.
 A wide walking base may increase stability-but at a cost of energy efficiency-and the center of mass remains in a box two inches tall and two inches wide as the individual ambulates forward in normal human locomotion.         
 
