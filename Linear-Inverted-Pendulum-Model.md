@@ -24,10 +24,14 @@ The kinectic and potential energy are function of x.
 Consider a pendulum of mass m and length l with angular displacement θ from the vertical. From the geometry, the expressions for the kinetic and potential energies are  
 K=(1/2)mv^2=(1/2)m(lθ)^2   
 U=mgl(1-cosθ)    
-Accordingly,
-
-
-
+Accordingly,   
+L=(1/2)m(lθ(dot))^2- mgl(1-cosθ)   
+dL/dθ=-mglsinθ.....................1)   
+dL/(dθ(dot))=ml^2θ ̇(dot)     
+(d dL/(dθ(dot)))/dt=ml^2θ(dot)(dot)...............2)    
+from 1) and 2),    
+θ(dot)(dot)=-(g/l)sinθ    
+ 
     
 ![Linear Inverted Pendulum Model](https://drive.google.com/drive/folders/0Bz2KzMk46eX5RUh4enpmZTRvblE)   
 This is the Lagrange’s equation for LIPM.For solving second order differential equation,we needinitial conditions,θ(0) and θ(dot)(0).   
