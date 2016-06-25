@@ -22,16 +22,17 @@ pathological gait. Nearly a century ago, A.A. Marks, an American prosthetist, of
 
 <a name="abcd2"></a> 
 ####Gate Terminology
-      1. Stance phase
-      2. Swing phase
-      3. Dual Support Phase (DSP)             
-      4. Single Support Phase (SSP)
-      5. Contralateral 
-      6. Ipsilateral
-      7. Step Length
-      8. Stride Length
-      9. Step Period
-     10. Stride Period
+      
+ 1. Stance phase
+ 2. Swing phase
+ 3. Dual Support Phase (DSP)             
+ 4. Single Support Phase (SSP)
+ 5. Contralateral 
+ 6. Ipsilateral
+ 7. Step Length
+ 8. Stride Length
+ 9. Step Period
+10. Stride Period
        
 
 1. Stance phase
@@ -39,16 +40,16 @@ pathological gait. Nearly a century ago, A.A. Marks, an American prosthetist, of
 
 2. Swing Phase 
     Swing denotes the time when the foot is in the air, constituting the remaining 38 percent of               
-    the gait cycle.the swing phase could be defined as the phase when all portions of the foot    
-    are in forward motion.                           
+the gait cycle.the swing phase could be defined as the phase when all portions of the foot    
+are in forward motion.                           
 
 3.Dual Support Phase (DSP)      
-    Double support is the period of time when both feet(limb) are in contact with the ground. 
-    This occurs twice in the gait cycle-at the beginning and end of stance phase Generally,the
-    periods of double-limb support represent 25 percent of the gait cycle
+  Double support is the period of time when both feet(limb) are in contact with the ground. 
+This occurs twice in the gait cycle-at the beginning and end of stance phase Generally,the
+periods of double-limb support represent 25 percent of the gait cycle
 
 4.Single Support Phase (SSP)
-   Single support is the period of time when only one foot is in contact with the ground. In walking,  is equal to the swing phase of the other limb.
+  Single support is the period of time when only one foot is in contact with the ground. In walking,  is equal to the swing phase of the other limb.
 
 5.Ipsilateral 
   The term ipsilateral is used to describe the same side of the body
@@ -56,12 +57,11 @@ pathological gait. Nearly a century ago, A.A. Marks, an American prosthetist, of
 6.Contralateral
   the term contralateral is used to describe the opposite side of the body or the opposite limb
 
-
 7.Step Length
-   step length is the distance in meters from a given floor-contact point of the ipsilateral (or originating)  foot in stance to the same floor-contact point of the contralateral (or opposite) foot in stance.
+  step length is the distance in meters from a given floor-contact point of the ipsilateral (or originating)  foot in stance to the same floor-contact point of the contralateral (or opposite) foot in stance.
 
-8. Stride Length
-     Stride length, on the other hand, contains both a left- and a right-step length. In the figure it is shown as the distance from right-heel contact to the following right-heel contact. 
+8.Stride Length
+  Stride length, on the other hand, contains both a left- and a right-step length. In the figure it is shown as the distance from right-heel contact to the following right-heel contact. 
 
 9.Step Period
    The step period is the segment of time in seconds taken for one     step to occur and is measured from an event of one foot to the following occurrence of the same event with the other foot.
@@ -103,17 +103,17 @@ These determinants of gait are based on two principles: 1) Any displacement that
 
 <a name="abcd51"></a> 
 #####Pelvic Rotation
-           The Stance leg is elastically linked through the joints of the  pelvis with the advancing swing leg. During the  swing phase, the pelvis rotates in the opposite direction, first returning to its neutral position and then continuing to rotate an additional 4 degrees. Thus the total range of pelvic rotation is 8 degrees as shown in the figure.
+The Stance leg is elastically linked through the joints of the  pelvis with the advancing swing leg. During the  swing phase, the pelvis rotates in the opposite direction, first returning to its neutral position and then continuing to rotate an additional 4 degrees. Thus the total range of pelvic rotation is 8 degrees as shown in the figure.
 
 In the act of pelvic rotation, both the stance and swing limbs are effectively lengthened through the rotation that uses the pelvic width to extend both support points. At the very time when the center of mass would otherwise drop excessively, this rotation prevents .95cm (3/8-inch) of downward displacement of the center of mass.
 
 <a name="abcd52"></a> 
 #####Pelvic Tilt 
- At mid stance, the center of mass reaches its highest point as the body vaults over a planted(stance)leg. It would be even higher were it not for the pelvis, which tilts down toward the swing side 5 degrees from vertical (positive Trendelenburg sign) and thus depresses the center of mass 0.5 cm (3/16-inch) in an efficient method of energy conservation. This is referred to as pelvic tilt and is possible only in conjunction with adequate limb clearance in swing phase as shown in the  Figure .The figure shows that Pelvic tilt reduces vertical displacement of the center of mass. 
+At mid stance, the center of mass reaches its highest point as the body vaults over a planted(stance)leg. It would be even higher were it not for the pelvis, which tilts down toward the swing side 5 degrees from vertical (positive Trendelenburg sign) and thus depresses the center of mass 0.5 cm (3/16-inch) in an efficient method of energy conservation. This is referred to as pelvic tilt and is possible only in conjunction with adequate limb clearance in swing phase as shown in the  Figure .The figure shows that Pelvic tilt reduces vertical displacement of the center of mass. 
 
 <a name="abcd53"></a> 
 #####Lateral Pelvic Displacement 
-       To avoid extraordinary muscular and balancing demands, the pelvis shifts over the support point of the stance limb. If the lower extremities dropped directly vertical from the hip joint, the center of mass would be required to shift three to four inches to each side to be positioned effectively over the supporting foot. The knees permit a vertical shinbone posture with both shinbones are in close proximity to each other. This narrows the walking base to 5-10 cm (2-4 inches) from heel center to heel center. This reduces the lateral shift required of the center of mass to 2.5 cm (1 inch) toward either side see the  Figure . the figure shows that Lateral pelvic displacement improves the position of the center of mass over the support limb .The walking base or stride/step width typically is measured from one ankle joint center to the other although it often is described as the measurement from heel center to heal center.
+To avoid extraordinary muscular and balancing demands, the pelvis shifts over the support point of the stance limb. If the lower extremities dropped directly vertical from the hip joint, the center of mass would be required to shift three to four inches to each side to be positioned effectively over the supporting foot. The knees permit a vertical shinbone posture with both shinbones are in close proximity to each other. This narrows the walking base to 5-10 cm (2-4 inches) from heel center to heel center. This reduces the lateral shift required of the center of mass to 2.5 cm (1 inch) toward either side see the  Figure . the figure shows that Lateral pelvic displacement improves the position of the center of mass over the support limb .The walking base or stride/step width typically is measured from one ankle joint center to the other although it often is described as the measurement from heel center to heal center.
 A wide walking base may increase stability-but at a cost of energy efficiency-and the center of mass remains in a box two inches tall and two inches wide as the individual ambulates forward in normal human locomotion.         
 
 <a name=abcd54></a>
