@@ -31,25 +31,26 @@ pathological gait. Nearly a century ago, A.A. Marks, an American prosthetist, of
       7. Step Length
       8. Stride Length
       9. Step Period
-    10. Stride Period
-      
+     10. Stride Period
+       
 
 1. Stance phase
     Stance is the time when the foot is in contact with the ground, constituting 62 percent of the gait cycle.
 
 2. Swing Phase 
-    Swing denotes the time when the foot is in the air, constituting the remaining 38 percent of                    
+    Swing denotes the time when the foot is in the air, constituting the remaining 38 percent of               
     the gait cycle.the swing phase could be defined as the phase when all portions of the foot    
     are in forward motion.                           
 
-3. Dual Support Phase (DSP)      
+3.Dual Support Phase (DSP)      
     Double support is the period of time when both feet(limb) are in contact with the ground. 
-    This occurs twice in the gait cycle-at the beginning and end of stance phase Generally, the                                                                                                                                                                                                               periods of double-limb support represent 25 percent of the gait cycle
+    This occurs twice in the gait cycle-at the beginning and end of stance phase Generally,the
+    periods of double-limb support represent 25 percent of the gait cycle
 
 4.Single Support Phase (SSP)
-   Single support is the period of time when only one foot is in contact with the ground. In walking, this is equal to the swing phase of the other limb.
+   Single support is the period of time when only one foot is in contact with the ground. In walking,  is equal to the swing phase of the other limb.
 
-5. Ipsilateral 
+5.Ipsilateral 
   The term ipsilateral is used to describe the same side of the body
 
 6.Contralateral
@@ -57,10 +58,10 @@ pathological gait. Nearly a century ago, A.A. Marks, an American prosthetist, of
 
 
 7.Step Length
-   step length is the distance in meters from a given floor-contact point of the ipsilateral (or originating) foot in stance to the same floor-contact point of the contralateral (or opposite) foot in stance.
+   step length is the distance in meters from a given floor-contact point of the ipsilateral (or originating)  foot in stance to the same floor-contact point of the contralateral (or opposite) foot in stance.
 
 8. Stride Length
-     Stride length, on the other hand, contains both a left- and a     right-step length. In the figure it is shown as the distance from right-heel contact to the following right-heel contact. 
+     Stride length, on the other hand, contains both a left- and a right-step length. In the figure it is shown as the distance from right-heel contact to the following right-heel contact. 
 
 9.Step Period
    The step period is the segment of time in seconds taken for one     step to occur and is measured from an event of one foot to the following occurrence of the same event with the other foot.
@@ -93,9 +94,9 @@ The total gait cycle can be divided into eight phases: initial contact (IC), loa
 ####Determinants of Gaits
 These determinants of gait are based on two principles: 1) Any displacement that elevates, depresses or moves the center of mass beyond normal maximum excursion limits wastes energy, and 2) Any abrupt or irregular movement will waste energy even when that movement does not exceed the normal maximum displacement limits of the center of mass.Saunders et al. defined walking as the translation of the center of mass through space in a manner requiring the least energy expenditure. They identified six determinants or variables that affect that energy expenditure: 
 
-1. Pelvic Rotation(#abcd51)
-2. Pelvic Tilt(#abcd52)
-3. Lateral Pelvic Displacement(#abcd53)
+1. [Pelvic Rotation](#abcd51)
+2. [Pelvic Tilt](#abcd52)
+3. [Lateral Pelvic Displacement](#abcd53)
 4. [Knee Flexion at midstance](#abcd54)
 5. [Foot and Ankle motion](#abcd55)
 6. [Knee Motion](#abcd56)
