@@ -1,7 +1,6 @@
 ##SWAYAT
 * Human Locomotion 
 * Linear Inverted Pendulum Model 
-* Kinematics
-* Gait Pattern Generation 
+* Kinematics 
 * COM trajectory Generation
 * Dynamics- Lagrangian Approach
