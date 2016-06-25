@@ -2,7 +2,7 @@
 * Human Locomotion 
 * Linear Inverted Pendulum Model 
 * Kinematics 
+* Dynamics- Lagrangian Approach
 * Gait Pattern Generation
 * COM trajectory Generation
-* Dynamics- Lagrangian Approach
 * Humanoid Circuit
