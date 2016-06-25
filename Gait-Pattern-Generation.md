@@ -5,3 +5,5 @@ From the Linear Inverted Pendulum Model, it was inferred that the maximum inclin
 X coordinate of stance hip : x_hip_stance=hip_height * cos (theta)
 Z  coordinate of stance hip :z_hip=hip_height *sin (theta)
 
+Where theta denotes the inclination of stance leg with the vertical
+Thus x-coordinates of stance hip range from -33.14 to 33.14 (mm)
