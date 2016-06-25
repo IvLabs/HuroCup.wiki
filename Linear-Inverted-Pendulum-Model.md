@@ -28,7 +28,7 @@ Accordingly,
 L=(1/2)m(lθ(dot))^2- mgl(1-cosθ)   
 dL/dθ=-mglsinθ.....................1)   
 dL/(dθ(dot))=ml^2θ ̇(dot)     
-(d dL/(dθ(dot)))/dt=ml^2θ(dot)(dot)...............2)    
+d(dL/dθ(dot))/dt=ml^2θ(dot)(dot)...............2)    
 from 1) and 2),    
 θ(dot)(dot)=-(g/l)sinθ    
  
@@ -55,7 +55,8 @@ Stride period will be same as that of normal pendulum.
 From the figure,let the rare foot be blue in colour and front foot be the black one initially.
 For balancing the CoM,point A must be located at centre of segment PQ.
 Therefore,from simple geometry,   
-step length=4Lsin(0)
+step length=4Lsin(0)   
+![](https://i.ytimg.com/vi/-QVENB3aEvY/maxresdefault.jpg)
 
 
 
