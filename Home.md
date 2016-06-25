@@ -5,3 +5,4 @@
 * Gait Pattern Generation
 * COM trajectory Generation
 * Dynamics- Lagrangian Approach
+* Humanoid Circuit
