@@ -13,7 +13,11 @@ X coordinate of swing hip trajectory : x_hip = x_hip_stance + 74*sin(delta)
 Z coordinate of swing hip trajectory : Same as z coordinate of stance hip.     
 Where delta denotes the range of angles obtained by taking the maximum hip inclination on both the sides .      
 
-Thus swing hip and stance hip trajectories were generated.   
+Thus swing hip and stance hip trajectories were generated.  
+
+![alt text](Pictures/stance hip.png "Title")
+
+![alt text](Pictures/swing hip.png "Title")       
 
 During walking , the COM shifts its position from center to stance leg and then back to center and this pattern repeats itself when swing leg becomes stance leg. Accordingly there is corresponding lateral shift in the positions of swing hip and stance hip which can be observed in the top view. When seen in front view the maximum angle made by the COM with the vertical (when it is shifted maximum to the stance leg side) is 8.865 degree .Thus the plot of shift of COM in top view is generated geometrically using this value of angle.
 
