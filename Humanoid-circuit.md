@@ -1,7 +1,7 @@
 INTRODUCTION
 
 Pre-requisites: Basic Knowledge of Eagle Software.
-To know how to get started with Eagle we suggest you to go through this page. You can refer to Jeremy Blum tutorials on youtube. 
+To know how to get started with Eagle we suggest you to go through this page. You can refer to [Jeremy Blum](https://www.youtube.com/watch?v=1AXwjZoyNno&list=PLir_96O_k3kmHN3q-WX2HuqpN327c4vkD) tutorials on youtube. 
 
 The circuit is the heart of a Humanoid. We preferred to design a customized PCB to power up the Humanoid. The circuit was made in Eagle Software.
 
