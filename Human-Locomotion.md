@@ -45,21 +45,20 @@ are in forward motion.
 
 3.Dual Support Phase (DSP)      
   Double support is the period of time when both feet(limb) are in contact with the ground. 
-This oc* Now, the previous stance leg during single support becomes the swing foot for the next three phases. Initial swing begins immediately after the swing foot leaves the ground and lasts until maximum knee flexion, where midswing starts. During midswing, the swing foot is brought past the stance foot, making sure that the foot has enough ground clearance. The phase ends when the tibia is perpendicular to the ground. The final phase, terminal swing, prepares the body for contact with the ground and fully extends the knee. This completes one gait cycle.
-curs twice in the gait cycle-at the beginning and end of stance phase Generally,the
-periods of double-limb support represent 25 percent of the gait cycle
+This oc* Now, the previous stance leg during single support becomes the swing foot for the next three phases. Initial swing begins immediately after the swing foot leaves the ground and lasts until maximum knee flexion, where midswing starts. During midswing, the swing foot is brought past the stance foot, making sure that the foot has enough ground clearance. The phase ends when the tibia is perpendicular to the ground. The final phase, terminal swing, prepares the body for contact with the ground and fully extends the knee. This completes one gait cycle.This occurs twice in the gait cycle-at the beginning and end of stance phase. Generally,the
+periods of double-limb support represent 25 percent of the gait cycle.
 
 4.Single Support Phase (SSP)
   Single support is the period of time when only one foot is in contact with the ground. In walking,  is equal to the swing phase of the other limb.
 
 5.Ipsilateral 
-  The term ipsilateral is used to describe the same side of the body
+  The term ipsilateral is used to describe the same side of the body.
 
 6.Contralateral
-  the term contralateral is used to describe the opposite side of the body or the opposite limb
+  The term contralateral is used to describe the opposite side of the body or the opposite limb.
 
 7.Step Length
-  step length is the distance in meters from a given floor-contact point of the ipsilateral (or originating)  foot in stance to the same floor-contact point of the contralateral (or opposite) foot in stance.
+  Step length is the distance in meters from a given floor-contact point of the ipsilateral (or originating)  foot in stance to the same floor-contact point of the contralateral (or opposite) foot in stance.
 
 8.Stride Length
   Stride length, on the other hand, contains both a left- and a right-step length. In the figure it is shown as the distance from right-heel contact to the following right-heel contact. 
