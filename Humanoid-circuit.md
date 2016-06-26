@@ -53,7 +53,9 @@ Fitpc can take an input between 10-12V. Here we supply 12V regulated supply to t
 The Herculex motors follows a full duplex asynchronous communication protocol. Each motor is assigned a unique ID for distinction of each herculex when several herculex are linked to one bus. By giving IDs to motors, Main Controller can control only the Herculex that you want to control. This allows the fitpc to communicate with the servos in the network by sending a request packet(data-angles) and receiving ACK packet(feedback) back from them.
 
 Since the motor must be controlled programmatically, we connected the motors to a GPIO pin of tiva via a switching circuitry. 
+
 **_Switching circuitry_**
+
 It mainly consists of a BJT and a p-channel mosfet. In the mosfet, the source terminal is connected to 12V and the load(motors) is connected between the drain terminal and ground. The  mosfet will be in ‘ON’ state if Vgs is negative(gate voltage < source voltage) and is lesser than Vth(a negative value for p-channel mosfet) and will be in the ‘OFF’ state if Vgs(gate voltage > source voltage) is greater than Vth(i.e if Vgs is less negative or positive when compared to Vth). We use a BJT as switch to give the desired voltage input to the gate terminal in order to drive the mosfet in ON/OFF state. BJTs are much more suitable than MOSFETs for driving low-power devices from MCUs. MOSFETs are better for high-power applications. 
 Here we have used a common emitter n-p-n transistor, where the tiva GPIO is connected to the base terminal. The load is connected between 12V supply and the collector terminal. Here, the mosfet circuitry is the load and we need to switch it ON/OFF. Hence the collector terminal goes to the gate terminal of the mosfet. 
 If the GPIO has a logic level ‘LOW’, the transistor will be in “cut-off region” or “OFF mode”. Thus the mosfet will also be in the ‘OFF’ state.
