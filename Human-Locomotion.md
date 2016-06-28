@@ -21,7 +21,7 @@ pathological gait. Nearly a century ago, A.A. Marks, an American prosthetist, of
 ![](https://github.com/IVLABS/HuroCup/blob/master/Wiki/9110f1.gif?raw=true)
 
 <a name="abcd2"></a> 
-####Gate Terminology
+####Gait Terminology
       
   1. Stance phase
   2. Swing phase
