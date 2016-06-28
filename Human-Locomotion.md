@@ -1,7 +1,7 @@
 ##Human Locomotion
 ####Contents
 1. [Introduction](#abcd1)
-2. [Gate Terminology](#abcd2)
+2. [Gait Terminology](#abcd2)
 3. [Gait functions](#abcd3)
 4. [Gait Phases](#abcd4) 
 5. [Determinants of Gaits](#abcd5)
