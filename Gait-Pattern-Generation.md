@@ -4,30 +4,31 @@ In designing these gaits we used the following constraints:
 ##Constraints:
 1)The foot of the robot should always be parallel to the ground.
 2)There is a knee flexion in the initial gait of the robot. This is because when the robot stands straight and it tries to walk , as the swing leg lifts its legs to walk it is lifted off the ground in a circular fashion and its not possible for the robot  to put its leg forward and work. And the other reason for knee flexion is  that the COM of the robot is at a lesser height which makes it more stable. 
+3)The vertical swing of COM  and hip is assumed to be zero. 
 ###Static Walking:
-         The static walking of the robot means that the COM of the robot always lies in the supporting polygon. In the double support phase , the polygon formed by both the feet together forms the support polygon and in a single support phase, the area covered by stance foot is  defined as the support polygon.  From the front view during the swing phase , the humanoid bends towards the stance leg which makes the COM of the humanoid to lie in the foot of stance leg.
+         The static walking of the robot means that the COM of the robot always lies in the supporting polygon. In the double support phase , the polygon formed by both the feet together forms the support polygon and in a single support phase, the area covered by stance foot is  defined as the support polygon.  From the front view during the swing phase , the humanoid bends towards the stance leg which makes the COM of the humanoid  lie inside the foot of stance leg.
 ##Kinematics:
-      The stride length of a robot  includes stance phase and swing phase of a single leg.  Here we will solve the whole kinematics for the stance phase since we considered our robot  to be LIPM (Linear Inverted Pendulum Model) which is applicable to the stance phase of the walking gait. The whole walking gait cycle can be divided into four parts  say dsp1, ssp1, dsp2, ssp2.
+      The stride length of a robot  includes stance phase and swing phase of a single leg. Here we will solve the whole kinematics for the stance phase since we considered our robot  to be LIPM (Linear Inverted Pendulum Model) which is applicable to the stance phase of the walking gait.
+ The whole walking gait cycle can be divided into four parts  say dsp1, ssp1, dsp2, ssp2.
 dsp1 (double support phase of right leg) : In this phase the robot shifts its COM onto the foot of its right foot.
 ssp1 (single support phase of right leg) : In this phase the robot's stance foot (right leg foot ) is at x=0 and the                           swing leg (left leg) completes a swing of a step length.
 dsp2 (double support phase of left leg)  : In this phase the robot's COM is shifted onto to left foot.
 ssp2 (single support phase of left leg)  : In this phase the stance foot (left foot ) is at x=75mm  and the swing leg completes a swing of a step length.
-The stance phase and swing phase are seen in correspondence with single  leg of the robot.
+
+The stance phase and swing phase are seen in correspondence with a single  leg of the robot.
 Stance Phase: This includes dsp1, ssp1 and dsp2 phases of the walking gait cycle.
 Swing Phase : This includes the ssp2 of the walking gait cycle.
 
+##  Hip Trajectories #
 
-
-##  Analysis of Hip Inclination #
-
-From the Linear Inverted Pendulum Model, it was inferred that the maximum inclination of stance leg when seen in side view is 8.93 degrees. Taking the point of contact of foot with the ground to be the origin , the stance hip trajectory was found using simple geometry. The vertical swing of COM  and hip is assumed to be zero . By dividing the time period into hundred small intervals , the stance hip trajectory was plotted using the method of sline interpolation as follows :-
+From the Linear Inverted Pendulum Model, it was inferred that the maximum inclination of stance leg, when seen along the Coronal Plane is 8.93 degrees. Taking the point of contact of stance foot with the ground to be the origin , the stance hip trajectory was found using simple geometry.By dividing the time period into hundred small intervals , the stance hip trajectory was plotted using the method of spline interpolation as follows :-
 
 X coordinate of stance hip : x_hip_stance=hip_height * cos (theta)    
 Z  coordinate of stance hip :z_hip=hip_height *sin (theta)    
 Where theta denotes the inclination of stance leg with the vertical     
 Thus x-coordinates of stance hip range from -33.14 to 33.14 (mm)    
   
-The step length as calculated from the LIPM is 75 mm. The pitch angles of all joints are same at the instant of start of stance  phase for swing leg and at the start of swing phase of stance leg. Thus we can calculate the maximum distance of separation between two hips as seen in top view which comes out to be 8.72mm . From this we can know the angle between two hips made with the vertical in top view. This angle is mere 6.756 degree. This  value, being very small can be neglected for human walking.    
+       The step length as calculated from the LIPM is 75 mm. The pitch angles of all joints are same at the instant of start of stance  phase for swing leg and at the start of swing phase of stance leg. Thus we can calculate the maximum distance of separation between two hips as seen in top view which comes out to be 8.72mm . From this we can know the angle between two hips made with the vertical in top view. This angle is mere 6.756 degree. 
 As the maximum angle between two hips is 6.756 degree, using this the swing hip trajectory is found out using simple geometry.     
 X coordinate of swing hip trajectory : x_hip = x_hip_stance + 74*sin(delta)      
 Z coordinate of swing hip trajectory : Same as z coordinate of stance hip.     
