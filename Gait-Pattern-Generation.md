@@ -11,6 +11,7 @@ In designing these gaits we used the following constraints:
 ###Static Walking:
 
          The static walking of the robot means that the COM of the robot always lies in the supporting polygon. 
+
 In the double support phase , the polygon formed by both the feet together forms the support polygon 
 and in a single support phase, the area covered by stance foot is  defined as the support polygon.  
 From the front view during the swing phase , the humanoid bends towards the stance leg which makes the COM of the humanoid  lie inside the foot of stance leg.
@@ -36,7 +37,10 @@ Z  coordinate of stance hip :z_hip=hip_height *sin (theta)
 Where theta denotes the inclination of stance leg with the vertical     
 Thus x-coordinates of stance hip range from -33.14 to 33.14 (mm)    
   
-       The step length as calculated from the LIPM is 75 mm. The pitch angles of all joints are same at the instant of start of stance  phase for swing leg and at the start of swing phase of stance leg. Thus we can calculate the maximum distance of separation between two hips as seen in top view which comes out to be 8.72mm . From this we can know the angle between two hips made with the vertical in top view. This angle is mere 6.756 degrees. 
+       The step length as calculated from the LIPM is 75 mm. 
+The pitch angles of all joints are same at the instant of start of stance  phase for swing leg and at the start of swing phase of stance leg.
+ Thus we can calculate the maximum distance of separation between two hips as seen in top view which comes out to be 8.72mm .
+ From this we can know the angle between two hips made with the vertical in top view. This angle is mere 6.756 degrees. 
 As the maximum angle between two hips is 6.756 degree, using this the swing hip trajectory is found out using simple geometry.     
 X coordinate of swing hip trajectory : x_hip = x_hip_stance + 74*sin(delta)      
 Z coordinate of swing hip trajectory : Same as z coordinate of stance hip.     
