@@ -28,7 +28,7 @@ Swing Phase : This includes the ssp2 of the walking gait cycle.
 
 ##Time period Of Walking Gait Cycle (T) : #
 
-         The time period of the stance phase is same as half of the time period (Tpend) of the linear inverted pendulum.  
+         The time period of the stance phase is same as half of the      time period (Tpend) of the linear inverted pendulum.  
 Time period of ssp   =  Time period of Swing phase = Tssp1=Tssp2=0.9Tstance
 Time period of dsp=Tdsp1=Tdsp2=0.05Tstance
 Time period of stance phase =Tdsp1+Tdsp2+Tssp1=0.05Tstance+0.9Tstance+0.05Tstance=Tstance=0.5Tpend
@@ -82,12 +82,8 @@ During the dsp1 , the stance and swing legs cover 5% of their trajectories and d
 ![alt text](https://github.com/IVLABS/HuroCup/blob/master/%2BAngles/swingfoot_traj.jpg "Title")   
 ## Inverse Kinematics for pitch angles: #
       As we determined the trajectories of the swing leg and stance leg in the stance phase, the pitch angles of the motors can be calculated using the transformation matrix.
-Transformation matrix =
-[ -sin(t1 + t2 + t3),         -cos(t1 + t2 + t3),    0,           - 93.0*sin(t1 + t2) - 93.0*sin(t1)]
-[                  0,                          0, -1.0,                                            0]                                                   
-[  cos(t1 + t2 + t3),     -1.0*sin(t1 + t2 + t3),    0,      93.0*cos(t1 + t2) + 93.0*cos(t1) + 67/2]
-[                  0,                          0,    0,                                          1.0]
- 
+
+![alt text](https://github.com/IVLABS/HuroCup/blob/master/%2BAngles/transformation_matrix.JPG "Title")   
      The last column of the above matrix is equated to the (x,y,z) of the hip of the leg with respect to the foot frame, in this way:
  - 93.0*sin(t1 + t2) - 93.0*sin(t1)=-foot_x+hip_x
 93.0*cos(t1 + t2) + 93.0*cos(t1) + 67/2=-foot_z+hip_z
@@ -103,3 +99,4 @@ The values would be varying from - θmax to + θmax in specific time period T wh
 Assuming the distribution to be sinusoidal, we get    
 θ(t)=θmax⁡ sin⁡(2*t*π)
 
+Plots of Swing Leg and Stance Leg in Stance Phase:
