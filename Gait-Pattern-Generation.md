@@ -11,7 +11,7 @@ In designing these gaits we used the following constraints:
 
          The static walking of the robot means that the COM of the robot always lies in the supporting polygon. In the double support phase , the polygon formed by both the feet together forms the support polygon and in a single support phase, the area covered by stance foot is  defined as the support polygon. From the front view during the swing phase , the humanoid bends towards the stance leg which makes the COM of the humanoid  lie inside the foot of stance leg.
 
-##Kinematics:
+##DSP and SSP Phases:
 
       The stride length of a robot  includes stance phase and swing phase of a single leg. 
 Here we will solve the whole kinematics for the stance phase. Since we considered our robot  to be LIPM (Linear Inverted Pendulum Model) which is applicable to the stance phase of the walking gait.
@@ -56,22 +56,38 @@ Thus swing hip and stance hip trajectories were generated.
 
 ![alt text](Pictures/swing hip.png "Title")       
 
-During walking , the COM shifts its position from center to stance leg and then back to center and this pattern repeats itself when swing leg becomes stance leg. Accordingly, there is corresponding lateral shift in the positions of swing hip and stance hip which can be observed in the top view. When seen in front view the maximum angle made by the COM with the vertical (when it is shifted maximum to the stance leg side) is 8.865 degree .Thus the plot of shift of COM in top view is generated geometrically using this value of angle.
+During walking , the COM shifts its position from center to stance leg and then back to center and this pattern repeats itself when swing leg becomes stance leg. Accordingly, there is a corresponding lateral shift in the positions of swing hip and stance hip which can be observed in the top view. When seen in front view the maximum angle made by the COM with the vertical (when it is shifted maximum to the stance leg side) is 8.865 degree .Thus the plot of shift of COM in top view is generated geometrically using this value of angle.
 
 ![alt text](Pictures/topview.png "Title")   
 
 ##2)Foot Trajectories : #
    
 ###Stance Foot  #
+
        During the whole stance period, the stance foot will be at x=0 according to the 'N' reference frame. 
+
 ###Swing Foot:  #
-During the dsp1, the swing foot at  x=-75, (half of the step length behind the stance foot) 
+During the dsp1, the swing foot at  x=-75, (half of the step length behind the stance foot).
+
 During the ssp phase, the swing foot travels along the trajectory and in the dsp2 phase it is at x=75
-(half of the step length in front of stance foot)
+(half of the step length in front of stance foot).
+
 Swing Foot Trajectory in its ssp phase: 
 ### Gaussian Curve:   #
           The Gaussian curve is much smoother (the slope is much finer) than the general sine curve. This makes the torques applied during the pickup and land off of the swing leg.
 During the dsp1 , the stance and swing legs cover 5% of their trajectories and during the SSP phase, they cover 90% of their trajectories and the remaining   5%  trajectories in the dsp2. 
+![alt text](https://github.com/IVLABS/HuroCup/blob/master/%2BAngles/swingfoot_traj.jpg "Title")   
+## Inverse Kinematics for pitch angles: #
+      As we determined the trajectories of the swing leg and stance leg in the stance phase, the pitch angles of the motors can be calculated using the transformation matrix.
+Transformation matrix =
+[ -sin(t1 + t2 + t3),         -cos(t1 + t2 + t3),    0,           - 93.0*sin(t1 + t2) - 93.0*sin(t1)]
+[                  0,                          0, -1.0,                                            0]                                                   
+[  cos(t1 + t2 + t3),     -1.0*sin(t1 + t2 + t3),    0,      93.0*cos(t1 + t2) + 93.0*cos(t1) + 67/2]
+[                  0,                          0,    0,                                          1.0]
+ 
+     The last column of the above matrix is equated to the (x,y,z) of the hip of the leg with respect to the foot frame, in this way:
+ - 93.0*sin(t1 + t2) - 93.0*sin(t1)=-foot_x+hip_x
+93.0*cos(t1 + t2) + 93.0*cos(t1) + 67/2=-foot_z+hip_z
 
 ## Calculating roll angles for stance foot motor  
 In order to calculate roll angle for the foot, let us consider the front view of the biped.
