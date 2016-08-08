@@ -32,27 +32,57 @@ Let us go step by step..
 
 The main source of power supply is a Lithium Polonium(Lipo) Battery. We used a 2200mAh, 3S, 
 20C Lipo battery. To know more about lipos, visit this page.
-Generally, a higher mAh battery weighs more and since the robot should be as light as possible, we used a 2200mAh. This mAh and discharge rating perfectly fulfills our requirements. Each motor(herculex drs0101 and drs0201) draws a current of ≈1A at stall torque conditions. The robot comprises of 20motors (20 DoF) and the total current drawn will be (20motors)\*(1A)=20A in the worst possible case (when all the motors are extremely loaded, which is rare). The lipo can safely discharge (20C)\*(2.2Ah)=44A of current in one hour and can easily supply the required current to the motors. Herculex motors can be subjected to a voltage range of 7.4-12V. We use a 3S(for ≈12V output) battery for this purpose. The reason why we did not use 2S lipo is because it would exactly provide (2S)*(3.7V)=7.4V and as the battery discharges, the voltage levels will go down and the motor would not get the required voltage to run.
+Generally, a higher mAh battery weighs more and since the robot should be as light as possible, we used a 2200mAh. This mAh and discharge rating perfectly fulfills our requirements. Each motor(herculex drs0101 and drs0201) draws a current of ≈0.6A at stall torque conditions. The robot comprises of 20motors (20 DoF) and the total current drawn will be (20motors)\*(0.6A)=12A in the worst possible case (when all the motors are extremely loaded, which is rare). The lipo can safely discharge (20C)\*(2.2Ah)=44A of current in one hour and can easily supply the required current to the motors. Herculex motors can be subjected to a voltage range of 7.4-12V. We use a 3S(for ≈12V output) battery for this purpose. The reason why we did not use 2S lipo is because it would exactly provide (2S)*(3.7V)=7.4V and as the battery discharges, the voltage levels will go down and the motor would not get the required voltage to run.
 
-The 3S lipo battery used, should ideally give 12V DC supply. But in practice flickering voltage ripples are observed. The lipo may also discharge excessively to meet the demands of the Load. To overcome the above stated problems, a Lipo protection circuit is designed.
-###Overcurrent/reverse current protection
+The 3S lipo battery used, should ideally give 12V DC supply. But in practice, flickering voltage ripples are observed. The lipo may also discharge excessively to meet the demands of the Load. To overcome the above-stated problems, a Lipo protection circuit is designed.
+###Overcurrent/Short-Circuit protection:
 A 20A fuse is used to prevent excessive discharge of lipo. 
-An N-channel mosfet (CSD18503KCS) was used as a switch to avoid reverse current flow. 
-An electrolytic capacitor is used to reduce the voltage ripples.
-A 12V zener diode is used as a voltage regulator.
-An LED is used as an indicator of power supply.
-###Discharge Protection
-The 3S Lipo battery consists of three 3.7V lipo cells in series. In order to make sure that one cell doesn’t discharge more than another cell, we check the voltages continuously across every cell. This is made possible by reading the ADC values across each cell. To Know more about discharge protection visit this page. 
-Since we have used Tiva, it takes an input of 3.3V. So it can’t take an input voltage in the range of 3.2V to 4.2V. So we scale down the voltage in the ratio 2:1, 4:1 and 8:1 for first, second and third cells respectively.
+###Reverse Polarity Protection:
+A P-channel MOSFET (FQP30N06L) is  used to avoid reverse polarity connections of the power supply. When the polarity of the power supply is reversed, the MOSFET acts as an open circuit 
+An N-channel MOSFET can also be used but P-channel was preferred here because when N-channel MOSFET is used it cuts the lower voltage like the ground.Cutting the ground from the circuit is not at all preferred.
 
-## 7.2. Fitpc Input
-Fitpc can take an input between 10-12V. Here we supply 12V regulated supply to the fitpc.
+There is a jumper to connect a Main  Power Switch.
+An electrolytic capacitor is used to reduce the ripples in the voltage.
+A 12V zener diode is used as a voltage regulator. The series resistance which should be used is very less and hence neglected as that small resistance can be obtained through the tracks connected.
+A LED is used as an indicator of power supply
 
-## 7.3. Motor control
+### Discharge Protection
+The 3S Lipo battery consists of three 3.7V lipo cells in series. In order to make sure that
+ a)  one cell doesn't discharge more than another cell and
+ b)  each cell doesn't discharge more than 3.2 volts,
+             we check the voltages continuously across every cell. This is made possible by reading   
+             the ADC values across each cell.
+Since we have used Tiva, it takes an input of 3.3V. So it can’t take an input voltage in the range of 3.2V to 4.2V. 
+The voltage across the first cell is around 3.2 to 4.2 volts and therefore it is scaled down to half using the potential divider network  and the ADC value is taken. The obtained add value say adc1, is multiplied by 2 in the code.
+The voltage across the first two cells together will be from 6.4 to 8.4 volts and therefore it is scaled down to one-fourth and the ADC value is taken. The obtained ADC value say adc2, is multiplied by 4 in the code.
+The voltage across the three cells together will be from 9.6 to 12.6 volts and therefore it is scaled down to one-eighth and the ADC value is taken. The obtained ADC value say adc3, is multiplied by 8 in the code.
+The adc1 value represents the voltage across the first cell of lipo battery and (adc2-adc1)  represents the voltage across the second cell and (adc3-adc2) the voltage across the third cell.
 
-The Herculex motors follows a full duplex asynchronous communication protocol. Each motor is assigned a unique ID for distinction of each herculex when several herculex are linked to one bus. By giving IDs to motors, Main Controller can control only the Herculex that you want to control. This allows the fitpc to communicate with the servos in the network by sending a request packet(data-angles) and receiving ACK packet(feedback) back from them.
+###3.3 Volts
+The 3.3 volts needed in the board is generated using the LM2937, which is a linear regulator, the power that can be generated at the maximum is , (5-3.3)*0.5=0.85W
+
+###5 Volts
+ The 5 volts is generated using the PTN78000W IC  , which is a switching voltage regulator with a maximum output current of 1.5A.
+
+###Fitpc
+Fitpc can take an input of  10-15V unregulated. Here we supply 12V regulated supply to the fitpc.
+
+##Motor control
+
+The Herculex motors follow a full duplex asynchronous communication protocol. Each motor is assigned a unique ID for the distinction of each HerculeX when several HerculeX are linked to one bus.
+Motor Control
+                The Herkulex motors can be controlled by sending the request packet from the USB port of the PC. 
+This can be done using the Herkulex manager or a USB to TTL converter(FTDI Chip).
+This also can be done by sending the same packet of data to some microcontroller and the microcontroller sends this to the motors using one of its serial ports.
+Here we used the Tiva C Series TM4C123G LaunchPad as a microcontroller which deals with 3.3 volts . But the HerkuleX motors work on 5 volts TTL logic level. So there should be a 3.3-5 volt bidirectional converter. To suffice this purpose, we used BSS138 Mosfet with pull up registers as a bidirectional converter.
+
+          Due to the IDs to motors, Main Controller can control any Herkulex it wants to control. This allows the fitpc to communicate with the servos in the network by sending a request packet(data-angles) and receiving ACK packet(feedback) back from them.
+
+
 
 Since the motor must be controlled programmatically, we connected the motors to a GPIO pin of tiva via a switching circuitry. 
+##Motors’ Power
+                  As soon as the circuit is powered, the motors are not given the power. Whenever we want the motors to run, then only the power is switched on using a GPIO pin of Tiva. This is done using a switching circuitry.
 
 **_Switching circuitry_**
 
@@ -72,13 +102,28 @@ Case 1: When the load is connected between 12V and the drain, and the source is 
                         
 Case 2: When the load is connected between source and ground, and the drain is connected   
               to 12V. 
-              In this case, when the mosfet is in the ‘ON’ mode, mosfet acts like a closed circuit and the    
+              In this case, when the MOSFET is in the ‘ON’ mode, MOSFET acts like a closed circuit and the    
               12V connected to drain appears on the source terminal. This makes Vgs negative (gate
-              voltage would either be 0V or 3.3V, which will be given by tiva. In both cases Vgs will
+              voltage would either be 0V or 3.3V, which will be given by the tiva board. In both cases Vgs will
               be negative). To make Vgs positive Vg should be greater than Vs(=12V) and we do not
               have a supply greater than 12V.
 
-The motors are powered as soon as the absolute value of gate voltage exceeds the threshold voltage, described in the mosfet datasheet. The load(motors) is connected between drain terminal of the mosfet and ground. When the mosfet is in ‘ON’ state, 12V supply line from the source terminal appears on drain terminal. This power line from drain is connected in parallel to a group of seven sets of motors and each set consisting of three motors connected in daisy chain(parallel connection). Here, we have connected not more than three motors in daisy chain because as the load increases the voltage across the battery keeps on decreasing. 
+The motors are powered as soon as the absolute value of gate voltage exceeds the threshold voltage, described in the MOSFET datasheet. The load(motors) is connected between the drain terminal of the MOSFET and ground. When the MOSFET is in ‘ON’ state, 12V supply line from the source terminal appears on drain terminal. This power line from the drain is connected in parallel to a group of seven sets of motors and each set consisting of three motors connected in a daisy chain(parallel connection). Here, we have connected not more than three motors in daisy chain because as the load increases the voltage across the battery keeps on decreasing. 
+##Switches
+There are 4 switches connected to the tiva board. 
+A switch is connected to a GPIO Pin using the pull-up resistor.
+The pull-up resistor should be of one-tenth of the internal resistance of the GPIO pin.
+Whenever the switch is not pressed it takes a HIGH (3.3 volts) as input and when the switch is pressed it takes a LOW (0 volts) as input.
+Whenever a Vcc is connected, a capacitor is connected to reduce the ripples in supply voltage.
+##LEDS
+There are four Leds and one RGB led on the board or which can be connected to the board.
+A Led is connected to the GPIO Pin of Tiva microcontroller board using  a transistor.
+The base of a transistor is connected to the GPIO pin via a resistor. The resistor is to increase the input impedance so that transistor can be switched between its cut-off and saturation levels.
+The led along with a resistor is connected between 5Volts and the collector of the transistor.
+When the base of transistor receives a HIGH (3.3 Volts), the transistor lies in the saturation region and the led glows and when the base receives a LOW (0 volts), the transistor is in its cut-off region and the led does not glow.
+##FTDI
+FTDI chip is being used to control the motors directly from fitpc.
+Initially, we placed the ftdi circuit on the pcb, but it is very hard to solder and desolder the FTDI chips. And moreover, the FTDI chips get burnt sometimes, which makes it even more difficult. So it has been decided that,  it would be better to use a module of FTDI chip which is already available in the market.
 
 VOILA! We’re done with this block of the circuit.
 
