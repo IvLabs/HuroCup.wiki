@@ -68,7 +68,8 @@ periods of double-limb support represent 25 percent of the gait cycle.
 
 10.Stride period
    Stride period or cycle time is the period of time in seconds from initial contact of one foot to the following initial contact of the same foot.
-  
+10.Stride period
+   Stride period or cycle time is the period of time in seconds from initial contact of one foot to the following initial contact of the same foot.  
 
 <a name="abcd3"></a> 
 ####Gait functions 
